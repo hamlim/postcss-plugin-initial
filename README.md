@@ -41,6 +41,23 @@ p {
 }
 ```
 
+`all: initial` is expanded to the initial value of every property listed in [`css-initials`](https://www.npmjs.com/package/css-initials):
+
+```css
+.class {
+  all: initial;
+}
+```
+
+```css
+.class {
+  align-content: stretch;
+  align-items: stretch;
+  /* …one declaration per property from css-initials… */
+  all: initial;
+}
+```
+
 ## Options
 
 ### replace
